@@ -1,0 +1,111 @@
+
+Host Name:                 FEF18150-618C-4
+OS Name:                   Microsoft Windows 10 Enterprise
+OS Version:                10.0.19041 N/A Build 19041
+OS Manufacturer:           Microsoft Corporation
+OS Configuration:          Standalone Workstation
+OS Build Type:             Multiprocessor Free
+Registered Owner:          N/A
+Registered Organization:   N/A
+Product ID:                00329-00000-00003-AA164
+Original Install Date:     11/6/2025, 2:42:28 PM
+System Boot Time:          12/9/2025, 7:48:24 PM
+System Manufacturer:       Microsoft Corporation
+System Model:              Virtual Machine
+System Type:               x64-based PC
+Processor(s):              1 Processor(s) Installed.
+                           [01]: Intel64 Family 6 Model 142 Stepping 9 GenuineIntel ~2712 Mhz
+BIOS Version:              Microsoft Corporation Hyper-V UEFI Release v4.1, 6/20/2024
+Windows Directory:         C:\Windows
+System Directory:          C:\Windows\system32
+Boot Device:               \Device\HarddiskVolume2
+System Locale:             en-us;English (United States)
+Input Locale:              en-us;English (United States)
+Time Zone:                 (UTC+08:00) Kuala Lumpur, Singapore
+Total Physical Memory:     4,095 MB
+Available Physical Memory: 2,667 MB
+Virtual Memory: Max Size:  5,823 MB
+Virtual Memory: Available: 4,307 MB
+Virtual Memory: In Use:    1,516 MB
+Page File Location(s):     C:\pagefile.sys
+Domain:                    WORKGROUP
+Logon Server:              \\FEF18150-618C-4
+Hotfix(s):                 N/A
+Network Card(s):           1 NIC(s) Installed.
+                           [01]: Microsoft Hyper-V Network Adapter
+                                 Connection Name: Ethernet
+                                 DHCP Enabled:    Yes
+                                 DHCP Server:     172.27.0.1
+                                 IP address(es)
+                                 [01]: 172.27.2.40
+                                 [02]: fe80::9184:99ea:5a0a:d0e4
+Hyper-V Requirements:      A hypervisor has been detected. Features required for Hyper-V will not be displayed.
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+System Idle Process              0 Services                   0          8 K
+System                           4 Services                   0        148 K
+Registry                       100 Services                   0     14,176 K
+smss.exe                       332 Services                   0      1,212 K
+csrss.exe                      436 Services                   0      5,364 K
+wininit.exe                    500 Services                   0      7,216 K
+services.exe                   548 Services                   0      8,304 K
+lsass.exe                      568 Services                   0     17,988 K
+svchost.exe                    684 Services                   0     33,480 K
+fontdrvhost.exe                732 Services                   0      4,568 K
+svchost.exe                    768 Services                   0     12,752 K
+svchost.exe                    884 Services                   0     72,292 K
+svchost.exe                    900 Services                   0     68,024 K
+svchost.exe                    932 Services                   0     19,128 K
+svchost.exe                    384 Services                   0     25,736 K
+svchost.exe                    704 Services                   0     30,308 K
+Memory Compression            1052 Services                   0          N/A
+svchost.exe                   1184 Services                   0     14,388 K
+svchost.exe                   1240 Services                   0     20,332 K
+svchost.exe                   1324 Services                   0      7,712 K
+svchost.exe                   1332 Services                   0      9,664 K
+spoolsv.exe                   1540 Services                   0     18,188 K
+svchost.exe                   1660 Services                   0     18,540 K
+svchost.exe                   1972 Services                   0     25,212 K
+svchost.exe                   1996 Services                   0      7,676 K
+CExecSvc.exe                   364 Services                   0      4,380 K
+svchost.exe                   2028 Services                   0     17,480 K
+VmComputeAgent.exe            2104 Services                   0      8,968 K
+svchost.exe                   2936 Services                   0      7,568 K
+csrss.exe                     2052 31C5CE94259D4006           1      5,876 K
+winlogon.exe                  2368 31C5CE94259D4006           1     11,720 K
+fontdrvhost.exe               2688 31C5CE94259D4006           1      5,844 K
+WUDFHost.exe                  2712 Services                   0     18,432 K
+dwm.exe                       2776 31C5CE94259D4006           1     60,976 K
+rdpclip.exe                   3168 31C5CE94259D4006           1     11,636 K
+sihost.exe                    3200 31C5CE94259D4006           1     29,328 K
+svchost.exe                   3308 31C5CE94259D4006           1     51,464 K
+taskhostw.exe                 3364 31C5CE94259D4006           1     15,848 K
+svchost.exe                   3560 Services                   0      7,700 K
+ctfmon.exe                    3616 31C5CE94259D4006           1     20,864 K
+explorer.exe                  3716 31C5CE94259D4006           1    154,484 K
+svchost.exe                   3776 31C5CE94259D4006           1     18,192 K
+SearchApp.exe                 4516 31C5CE94259D4006           1    214,712 K
+RuntimeBroker.exe             4588 31C5CE94259D4006           1     45,948 K
+RuntimeBroker.exe             4660 31C5CE94259D4006           1     13,240 K
+TextInputHost.exe             5004 31C5CE94259D4006           1     40,708 K
+dllhost.exe                   4716 31C5CE94259D4006           1     14,448 K
+StartMenuExperienceHost.e      508 31C5CE94259D4006           1     64,884 K
+RuntimeBroker.exe             4056 31C5CE94259D4006           1     29,996 K
+svchost.exe                   5572 Services                   0      7,884 K
+svchost.exe                   5872 Services                   0     13,096 K
+svchost.exe                   5924 Services                   0     10,736 K
+svchost.exe                   3900 Services                   0     20,716 K
+SecurityHealthService.exe     4884 Services                   0     12,408 K
+ShellExperienceHost.exe       5264 31C5CE94259D4006           1     59,208 K
+RuntimeBroker.exe             4208 31C5CE94259D4006           1     28,064 K
+SearchApp.exe                 5312 31C5CE94259D4006           1    418,524 K
+svchost.exe                   4008 Services                   0      9,196 K
+svchost.exe                   1836 Services                   0     15,280 K
+ApplicationFrameHost.exe      4308 31C5CE94259D4006           1     26,792 K
+smartscreen.exe               6068 31C5CE94259D4006           1     23,516 K
+cmd.exe                       4524 31C5CE94259D4006           1      4,748 K
+conhost.exe                   4292 31C5CE94259D4006           1     21,228 K
+WmiPrvSE.exe                  5176 Services                   0     15,344 K
+WmiPrvSE.exe                  4100 Services                   0      8,996 K
+tasklist.exe                  3964 31C5CE94259D4006           1      8,860 K
